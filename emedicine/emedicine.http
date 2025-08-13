@@ -1,0 +1,6 @@
+@emedicine_HostAddress = http://localhost:5235
+
+GET {{emedicine_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
